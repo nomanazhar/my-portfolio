@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container">
+        <a href="#home" class="logo">MyPortfolio</a>
+        <ul class="nav-links">
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Resume</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero container">
+        <div class="hero-content">
+          <h1>Hi, I'm <span class="accent">Your Name</span></h1>
+          <p class="subtitle">Front‑End Developer crafting clean, accessible web experiences.</p>
+          <div class="cta">
+            <a class="btn primary" href="#projects">View Projects</a>
+            <a class="btn ghost" href="#contact">Contact Me</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="blob"></div>
+        </div>
+      </section>
+
+      <section id="skills" class="section container">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills">
+          <div class="skill-group">
+            <h3>Frontend</h3>
+            <div class="chips">
+              <span class="chip">HTML5</span>
+              <span class="chip">CSS3</span>
+              <span class="chip">JavaScript</span>
+              <span class="chip">React</span>
+              <span class="chip">Next.js</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3>Design</h3>
+            <div class="chips">
+              <span class="chip">Figma</span>
+              <span class="chip">Design Systems</span>
+              <span class="chip">Accessibility</span>
+              <span class="chip">Animations</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3>Tools</h3>
+            <div class="chips">
+              <span class="chip">Git</span>
+              <span class="chip">Vite</span>
+              <span class="chip">Webpack</span>
+              <span class="chip">Testing</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="section container">
+        <h2 class="section-title">Services</h2>
+        <div class="grid services">
+          <article class="card">
+            <h3>Landing Pages</h3>
+            <p>High‑impact pages optimized for conversions, SEO, and performance.</p>
+          </article>
+          <article class="card">
+            <h3>UI Development</h3>
+            <p>Implement pixel‑perfect, accessible components and design systems.</p>
+          </article>
+          <article class="card">
+            <h3>Performance</h3>
+            <p>Audit and optimize Core Web Vitals for a snappy user experience.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects" class="section container">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="grid projects">
+          <article class="card">
+            <div class="card-media">🎨</div>
+            <h3>UI Components</h3>
+            <p>Reusable, accessible components built with semantic HTML and modern CSS.</p>
+            <a class="link" href="#" target="_blank" rel="noopener">Preview</a>
+          </article>
+          <article class="card">
+            <div class="card-media">⚡</div>
+            <h3>Performance Audit</h3>
+            <p>Optimized loading, rendering, and interactions for a smoother UX.</p>
+            <a class="link" href="#" target="_blank" rel="noopener">Case Study</a>
+          </article>
+          <article class="card">
+            <div class="card-media">🗺️</div>
+            <h3>Landing Pages</h3>
+            <p>High‑converting responsive pages with thoughtful typography and layout.</p>
+            <a class="link" href="#" target="_blank" rel="noopener">Live Demo</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="experience" class="section container">
+        <h2 class="section-title">Experience</h2>
+        <ol class="timeline">
+          <li>
+            <div class="timeline-point"></div>
+            <div class="timeline-card">
+              <h3>Front‑End Developer — Freelance</h3>
+              <span class="muted">2023 — Present</span>
+              <p>Built responsive apps and sites for startups across fintech and SaaS.</p>
+            </div>
+          </li>
+          <li>
+            <div class="timeline-point"></div>
+            <div class="timeline-card">
+              <h3>Web Developer — Agency</h3>
+              <span class="muted">2021 — 2023</span>
+              <p>Delivered multi‑brand component libraries and marketing websites.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section id="testimonials" class="section container">
+        <h2 class="section-title">Testimonials</h2>
+        <div class="grid testimonials">
+          <blockquote class="quote">
+            <p>“Delivered beyond expectations — fast, clean, and accessible.”</p>
+            <footer>— Client A</footer>
+          </blockquote>
+          <blockquote class="quote">
+            <p>“A joy to work with. Great communication and thoughtful UX.”</p>
+            <footer>— Client B</footer>
+          </blockquote>
+        </div>
+      </section>
+
+      <section id="blog" class="section container">
+        <h2 class="section-title">Latest Articles</h2>
+        <div class="grid blog">
+          <article class="card blog-card">
+            <h3>Improve Core Web Vitals</h3>
+            <p class="muted">Practical steps to speed up your site.</p>
+            <a class="link" href="#">Read</a>
+          </article>
+          <article class="card blog-card">
+            <h3>Design Systems 101</h3>
+            <p class="muted">How to build consistent, scalable UIs.</p>
+            <a class="link" href="#">Read</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="faq" class="section container">
+        <h2 class="section-title">FAQ</h2>
+        <div class="accordion" id="faq-acc">
+          <details class="acc-item">
+            <summary>What services do you offer?</summary>
+            <div class="acc-panel">UI development, landing pages, performance optimization, and audits.</div>
+          </details>
+          <details class="acc-item">
+            <summary>What is your typical timeline?</summary>
+            <div class="acc-panel">1–3 weeks for small projects, 4–8 weeks for larger engagements.</div>
+          </details>
+          <details class="acc-item">
+            <summary>Do you provide maintenance?</summary>
+            <div class="acc-panel">Yes, ongoing support and iteration plans are available.</div>
+          </details>
+        </div>
+      </section>
+
+      <section id="newsletter" class="section container">
+        <div class="cta-box">
+          <h2 class="section-title">Stay in the loop</h2>
+          <p class="muted">Occasional updates about articles and projects. No spam.</p>
+          <form class="newsletter" onsubmit="return false;">
+            <input type="email" placeholder="Your email" aria-label="Your email" />
+            <button class="btn primary" type="submit">Subscribe</button>
+          </form>
+        </div>
+      </section>
+
+      <section id="about" class="section container">
+        <h2 class="section-title">About</h2>
+        <div class="about">
+          <img class="avatar" src="https://avatars.githubusercontent.com/u/9919?s=200&v=4" alt="Profile avatar" />
+          <p>
+            I specialize in building fast, accessible, and maintainable web interfaces. I enjoy
+            design systems, micro‑animations, and turning complex problems into simple UIs.
+          </p>
+        </div>
+      </section>
+
+      <section id="contact" class="section container">
+        <h2 class="section-title">Contact</h2>
+        <form class="contact" onsubmit="return false;">
+          <div class="row">
+            <input type="text" placeholder="Your name" aria-label="Your name" />
+            <input type="email" placeholder="Email" aria-label="Email" />
+          </div>
+          <textarea rows="5" placeholder="Message" aria-label="Message"></textarea>
+          <div class="row end">
+            <button class="btn primary" type="submit">Send</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>© <span id="year"></span> Your Name</span>
+        <div class="socials">
+          <a href="#" aria-label="GitHub" target="_blank" rel="noopener">GitHub</a>
+          <a href="#" aria-label="LinkedIn" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="#" aria-label="Email" target="_blank" rel="noopener">Email</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+      const acc = document.getElementById('faq-acc');
+      if (acc) {
+        acc.addEventListener('click', function (e) {
+          if (e.target.tagName === 'SUMMARY') {
+            const item = e.target.parentElement;
+            for (const d of acc.querySelectorAll('details')) {
+              if (d !== item) d.removeAttribute('open');
+            }
+          }
+        });
+      }
+    </script>
+  </body>
+  </html>
+
+
